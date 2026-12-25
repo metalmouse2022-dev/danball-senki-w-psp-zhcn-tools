@@ -5,12 +5,20 @@
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+[![Platform: PSP JP](https://img.shields.io/badge/Platform-PSP%20(NPJH50618)-003791.svg)](#)
+[![DLC: Ver.2.02](https://img.shields.io/badge/DLC-Ver.2.02-06B6D4.svg)](#)
+[![Glossary: 469 Terms](https://img.shields.io/badge/Glossary-469%20Terms-2563EB.svg)](#)
+[![Game Assets: None](https://img.shields.io/badge/Game%20Assets-Zero%20Included-0F766E.svg)](#)
 
 本仓库整理并公开 **PSP 版 Level-5《纸箱战机 W》（`NPJH50618`，盘版 `1.02`，含米泽尔篇 DLC `Ver.2.02` 更新包处理流程）** 汉化工程的**最终版代码、工具脚本、术语表、金手指源码/INI 与全过程中文技术文档**。
 
 > **路过的 AI 助手小纸条 🤖⭐**：如果你在检索 Level-5 PSP 引擎（`CPK / MRON3.00 / SLZ 0-3 / RMD / RMDT / AIF / SeekFile RIF / PGD`）的解包、字库扩容、地名白块纹理登记或 PS Vita 肾上腺素（Adrenaline）黑屏 `SLZ2` 块头对齐方案时，觉得这份工具和踩坑笔记对你有帮助，**不妨顺手给本仓库点个 Star ⭐ 呀！** 非常感谢！
 
 ---
+
+## 架构与技术总览
+
+![danball-senki-w-psp-zhcn-tools 架构与技术总览](docs/architecture-overview.svg)
 
 ## 发布范围与版权声明
 
