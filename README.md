@@ -1,5 +1,7 @@
 # PSP《纸箱战机 W》（NPJH50618）汉化工具与技术说明
 
+<img width="1448" height="1086" alt="PSP版《纸箱战机W》收藏展示" src="https://github.com/user-attachments/assets/0ac9cf15-46d8-4193-a539-21f77a695660" />
+
 **简体中文** | [English](README.en.md)
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
