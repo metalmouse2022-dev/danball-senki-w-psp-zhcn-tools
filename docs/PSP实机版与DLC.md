@@ -1,5 +1,7 @@
 # PSP 本篇与米泽尔篇 DLC
 
+**简体中文** | [English](PSP_HARDWARE_AND_DLC.en.md)
+
 2026-11-20。主人确认实机修复 v3 与米泽尔篇 DLC r04 实机测试通过。结论按本次反馈记载，设备型号与逐关覆盖未单列。发布目录中的两份文件已与验收构建核对 SHA-256。
 
 - [本篇 ISO（实机修复 v3）](<../【AI汉化】PSP Level5《纸箱战机W》/【AI汉化】PSP Level5《纸箱战机W》(实机修复v3).iso>) · SHA-256 `10de76786ea8ad7051fb1c7e1fb8fb2530390439bed418ed240b33d1e314e39e`
@@ -7,7 +9,7 @@
 
 ## 更新装载与实测
 
-此前验证 DLC r03 时，PPSSPP `1.19.3` 从 ISO 启动报下载数据损坏。更新文件与附带数据的路径和内容均已核对。该版从 ISO 启动盘内 `EBOOT.BIN`，缺少外置 `PBOOT.PBP` 的启动路径。保留当时的 ISO 与 r03，改用官方便携开发版 `v1.20.4-5015-g9416bbcab0d7` 和隔离记忆棒，主人确认通过。[旧版加载器](https://github.com/hrydgard/ppsspp/blob/v1.19.3/Core/PSPLoaders.cpp) · [外置更新装载](https://github.com/hrydgard/ppsspp/blob/master/docs/pkg_notes.md#how-ppsspp-handles-them) · [测试环境记录](../work/dlc_202/ppsspp_20261119/check.json)
+此前验证 DLC r03 时，PPSSPP `1.19.3` 从 ISO 启动报下载数据损坏。更新文件与附带数据的路径和内容均已核对。该版从 ISO 启动盘内 `EBOOT.BIN`，缺少外置 `PBOOT.PBP` 的启动路径。保留当时的 ISO 与 r03，改用官方便携开发版 `v1.20.4-5015-g9416bbcab0d7` 和隔离记忆棒，主人确认通过。[旧版加载器](https://github.com/hrydgard/ppsspp/blob/v1.19.3/Core/PSPLoaders.cpp) · [外置更新装载](https://github.com/hrydgard/ppsspp/blob/master/docs/pkg_notes.md#how-ppsspp-handles-them) · `work/dlc_202/ppsspp_20261119/check.json`（本地未随仓库上传）
 
 1. 解压 DLC 包，把内部 `PSP` 目录合并到模拟器记忆棒根目录，或在备用 PSP 卡上按下表放置。PSP 用的 ISO 放在记忆棒根目录 `ISO/`。
 2. 冷启动 ISO，查看标题左下角的 `Ver.2.02`，然后读普通存档副本。复测米泽尔篇时检查任务目标和装备说明，遇到扭蛋提示时对照机体名。若仍报错，记录画面的版本和触发操作，再用同一环境对照原版更新。
@@ -25,7 +27,7 @@
 
 将 EDAT/PGD 解到 CPK，沿用本篇的 MRON、SLZ、RMD/RMDT 工具及译文库。两类 16px 资源分别预留 271 和 297 个通用字槽。回填时保留原分段，核对 RIF 读长，再封回 PGD 核其头、块表和各块。小包 `ex02` 曾完成与日版逐字节相同的原样重封。`DA2FILE_PSP_OVL.DNS` 沿用原件。[PGD 工具](../tools/w_dlc_read_pgd.c) · [r03 构建工具](../tools/build_w_dlc_text.py)
 
-r03 回读确认 49,079 处文字已回填，164 处难辨文字或内部标签保留。五个超限段通过缩译和复用已有字形装回原槽。50 条扭蛋和到货提示用简短英文，机体名仍为中文，压缩后为 5,376 / 6,144 字节。[DLC 译文库](../text/dlc_202/translation_memory.jsonl)
+r03 回读确认 49,079 处文字已回填，164 处难辨文字或内部标签保留。五个超限段通过缩译和复用已有字形装回原槽。50 条扭蛋和到货提示用简短英文，机体名仍为中文，压缩后为 5,376 / 6,144 字节。`text/dlc_202/translation_memory.jsonl`（本地未随仓库上传）
 
 r03 盘点了 1,291 张去重图片，其中 91 张与本篇不同。r04 处理标题和图标，覆盖见下节。
 
@@ -37,13 +39,13 @@ PSP 游戏列表的图标和简介在 `PBOOT.PBP` 的 `ICON0` 和 `PIC0`。两�
 
 随附的 `NPJH50618DLCDATA`、`NPJH50618UNLOCKDATA` 各有一幅 144×80 存档列表图标和相同图像的别名副本。二者都已汉化，解锁图也同步到了 ex01 的 `1304/0`。两份随附存档的 `PARAM.SFO` 和 `SAVEDATA.BIN` 逐字节保留 r03 内容。存档详情里的日文标题、说明仍沿用原文。
 
-已装 r03 时更新 `PSP/GAME/NPJH50618`，再从包内两份对应的 `PSP/SAVEDATA` 子目录复制 `ICON0*.PNG`。首次安装按上表放置完整 r04。检查图标、署名简介、标题的 `Ver.2.02`、中文徽标和两份存档图标。[r04 构建工具](../tools/build_w_dlc_graphics_r04.py) · [署名说明页](../work/dlc_202/art_r04/PIC0_credit.png)
+已装 r03 时更新 `PSP/GAME/NPJH50618`，再从包内两份对应的 `PSP/SAVEDATA` 子目录复制 `ICON0*.PNG`。首次安装按上表放置完整 r04。检查图标、署名简介、标题的 `Ver.2.02`、中文徽标和两份存档图标。[r04 构建工具](../tools/build_w_dlc_graphics_r04.py) · `work/dlc_202/art_r04/PIC0_credit.png`（本地未随仓库上传）
 
 ### r05 本篇图片同步
 
 DLC 2.02 带有自己的通用按键图 `1000/86` 和战斗准备按钮图 `1049/0`。用日版图的解压哈希配对，从实机修复 v3 读取对应中文图，共恢复 14 种贴图的 19 处覆盖，其中 ex01 有 14 处、ex02 有 5 处。包括确认、取消和切换提示，战斗准备的五个按钮，以及部分提示和招式名。
 
-离线回读核对了中文贴图、原位压缩预算、SLZ2 块头对齐、CPK 索引及 PGD 校验。已装 r04 的情况下，从 r05 复制两份 `EDAT` 到 `PSP/GAME/NPJH50618/`，旧文件留作回退。冷启动后进入原截图里的战斗准备和按键提示界面复测。实机结果待反馈。[r05 测试包](../build/米泽尔篇DLC汉化_r05_图片同步.zip) · [离线报告](../build/米泽尔篇DLC汉化_r05_图片同步.json) · [同步脚本](../tools/build_w_dlc_image_sync.py)
+离线回读核对了中文贴图、原位压缩预算、SLZ2 块头对齐、CPK 索引及 PGD 校验。已装 r04 的情况下，从 r05 复制两份 `EDAT` 到 `PSP/GAME/NPJH50618/`，旧文件留作回退。冷启动后进入原截图里的战斗准备和按键提示界面复测。实机结果待反馈。`build/米泽尔篇DLC汉化_r05_图片同步.zip`（本地未随仓库上传） · `build/米泽尔篇DLC汉化_r05_图片同步.json`（本地未随仓库上传） · [同步脚本](../tools/build_w_dlc_image_sync.py)
 
 ## 本篇早期移植记录
 
