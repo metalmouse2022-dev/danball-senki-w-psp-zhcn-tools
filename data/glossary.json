@@ -1,0 +1,3010 @@
+[
+  {
+    "ja": "AX-00",
+    "zh": "AX-00",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "Gレックス",
+    "zh": "G雷克斯",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "K・アーサー",
+    "zh": "K·亚瑟",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "NICS",
+    "zh": "NICS",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "保留英文及原有宽度"
+  },
+  {
+    "ja": "XF-05",
+    "zh": "XF-05",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "いいえ",
+    "zh": "否",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "うる",
+    "zh": "卖",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "かう",
+    "zh": "买",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "さくら☆零号機",
+    "zh": "樱花☆零号机",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "つづきから",
+    "zh": "继续游戏",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "はい",
+    "zh": "是",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "はじめから",
+    "zh": "开始游戏",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "やめる",
+    "zh": "取消",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "アイアンダガー",
+    "zh": "铁匕首",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アイギスシールド",
+    "zh": "埃癸斯盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アイスバーグアックス",
+    "zh": "冰山之斧",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アキノブ",
+    "zh": "秋信",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "兄弟支线。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "アキハバラ",
+    "zh": "秋叶原",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "地名"
+  },
+  {
+    "ja": "アキレス",
+    "zh": "阿喀琉斯",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "アキレスⅡ",
+    "zh": "阿喀琉斯Ⅱ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "アキレスシールド",
+    "zh": "阿喀琉斯盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アキレスタンク",
+    "zh": "阿喀琉斯坦克",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "アキレスタンクアーム",
+    "zh": "阿喀琉斯坦克臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アキレスディード",
+    "zh": "阿喀琉斯·迪德",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "アキレス・ディード",
+    "zh": "阿喀琉斯·迪德",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "アキレスＢ",
+    "zh": "阿喀琉斯Ｂ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "アサシン",
+    "zh": "刺客",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アスカ",
+    "zh": "明日香",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "アストラルランス",
+    "zh": "星界长枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アタックファンクション",
+    "zh": "攻击型必杀技",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アトラスランス",
+    "zh": "阿特拉斯骑枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アヌビス",
+    "zh": "阿努比斯",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アポロカイザー",
+    "zh": "阿波罗凯撒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アマゾネス",
+    "zh": "亚马逊",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アラン・ウォーゼン",
+    "zh": "阿兰·沃森",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "欧米伽戴因负责人"
+  },
+  {
+    "ja": "アルテミス",
+    "zh": "阿尔忒弥斯",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "沿用已验收译词"
+  },
+  {
+    "ja": "アロハロア島",
+    "zh": "阿罗哈洛亚岛",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "阿尔忒弥斯赛场所在岛屿"
+  },
+  {
+    "ja": "アンリミテッドレギュレーション",
+    "zh": "无限制规则",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アヴェンジャー",
+    "zh": "复仇者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アーチャーライフル",
+    "zh": "弓手步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "アーミージェネラル",
+    "zh": "陆军将领",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "イエローバズーカ",
+    "zh": "黄色火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "イノセントナックル",
+    "zh": "纯真拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "イフリート",
+    "zh": "伊弗利特",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "イフリート・アポロ",
+    "zh": "伊弗利特·阿波罗",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "イプシロン",
+    "zh": "伊普西龙",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "イプシロンＭ",
+    "zh": "伊普西龙Ｍ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "インセクター",
+    "zh": "虫甲兵",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インドラアーム",
+    "zh": "因陀罗臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インパクトカイザー",
+    "zh": "冲击凯撒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インビジブル",
+    "zh": "隐身",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インビット",
+    "zh": "因比特",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インフィニティーネット",
+    "zh": "无限网络",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "インフェルノモード",
+    "zh": "地狱模式",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ウォーリアー",
+    "zh": "战士",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ウォーリアーSP",
+    "zh": "战士SP",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ウルトラランチャー",
+    "zh": "超能发射器",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "エジプト",
+    "zh": "埃及",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "エルシオン",
+    "zh": "艾尔西昂",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "エレメントセイバー",
+    "zh": "元素军刀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "エンジェルスター",
+    "zh": "天使之星",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "剧情场所名"
+  },
+  {
+    "ja": "エンフォーサー",
+    "zh": "执法者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "エンペラーM3",
+    "zh": "皇帝M3",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "エンペラーランチャー",
+    "zh": "皇帝发射器",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オシリス",
+    "zh": "奥西里斯",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "オタイエロー",
+    "zh": "黄色御宅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "对白用全名，短名牌保留短译"
+  },
+  {
+    "ja": "オタクロス",
+    "zh": "御宅王",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "当前项目译名"
+  },
+  {
+    "ja": "オタゴールド",
+    "zh": "金色御宅",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "オタシルバー",
+    "zh": "银色御宅",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "オタピンク",
+    "zh": "粉红御宅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "对白用全名，短名牌保留短译"
+  },
+  {
+    "ja": "オタブラック",
+    "zh": "黑色御宅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "对白用全名，短名牌保留短译"
+  },
+  {
+    "ja": "オタブルー",
+    "zh": "蓝色御宅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "对白用全名，短名牌保留短译"
+  },
+  {
+    "ja": "オタレッド",
+    "zh": "红色御宅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "对白用全名，短名牌保留短译"
+  },
+  {
+    "ja": "オメガダイン",
+    "zh": "欧米伽戴因",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "比赛相关组织暂定译名"
+  },
+  {
+    "ja": "オリオン",
+    "zh": "奥里昂",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "オルテガ",
+    "zh": "奥尔特加",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オーウェン・カイオス",
+    "zh": "欧文·凯奥斯",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "NICS 长官，和杰西卡姓氏统一"
+  },
+  {
+    "ja": "オーガハンマー",
+    "zh": "食人魔重锤",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オーディン",
+    "zh": "奥丁",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "オーディーン",
+    "zh": "奥丁",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オーディーンＪ",
+    "zh": "奥丁Ｊ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "オートマチックガン",
+    "zh": "自动枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オーバルシールド",
+    "zh": "椭圆盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オールリペアフル",
+    "zh": "全队完全修理包",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "オーレギオン",
+    "zh": "奥雷吉昂",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "カイザ",
+    "zh": "凯撒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カイゼルスパイク",
+    "zh": "凯撒长矛",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カウンターアタック",
+    "zh": "反击",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カスタマイズ",
+    "zh": "改装",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "カブト",
+    "zh": "甲虫",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カブトハンマー",
+    "zh": "甲虫锤",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カラミティライオット",
+    "zh": "灾厄狂潮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カンウ",
+    "zh": "关羽",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "カンジ",
+    "zh": "完治",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "学校支线暂定译名。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "カービンM3",
+    "zh": "卡宾枪M3",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "カービンM4",
+    "zh": "卡宾枪M4",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ガシャポン",
+    "zh": "扭蛋",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ガニメデ",
+    "zh": "盖尼米德",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "キグナス・ノワール",
+    "zh": "黑天鹅座",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "キャプテンシールド",
+    "zh": "队长盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "キャプテントリトーン",
+    "zh": "特里同船长",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "キャンベルン",
+    "zh": "坎贝伦",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "澳大利亚城市"
+  },
+  {
+    "ja": "キラードロイド",
+    "zh": "杀手机器人",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "兵器类型"
+  },
+  {
+    "ja": "キリト",
+    "zh": "桐人",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "仅指风摩桐人时"
+  },
+  {
+    "ja": "キーアイテム",
+    "zh": "关键道具",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ギガントアックス",
+    "zh": "巨人战斧",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クイーン",
+    "zh": "皇后",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クイーンズハート",
+    "zh": "女王之心",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クノイチ",
+    "zh": "女忍者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クノイチ弐式",
+    "zh": "女忍者二式",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "クリムゾンアーム",
+    "zh": "绯红臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クリムゾンエンペラー",
+    "zh": "绯红皇帝",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "クリムゾンスラッシュ",
+    "zh": "深红斩击",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "クレジット",
+    "zh": "信用点",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "金额 C 另保留原样"
+  },
+  {
+    "ja": "クロガネノコダチ",
+    "zh": "黑铁小太刀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グラディウス",
+    "zh": "格拉迪乌斯",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "グラディエーター",
+    "zh": "角斗士",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グランドスフィア",
+    "zh": "大地球体",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "剧情设施"
+  },
+  {
+    "ja": "グランドドリル",
+    "zh": "大地钻头",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グリス",
+    "zh": "润滑脂",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "W 道具与教程"
+  },
+  {
+    "ja": "グリーンリボン",
+    "zh": "绿丝带",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グレイス・ホーネット",
+    "zh": "优雅·大黄蜂",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "グレイメイド",
+    "zh": "灰女仆",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グレースヒルズ",
+    "zh": "格雷斯山丘",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "地图和送书支线"
+  },
+  {
+    "ja": "グレートアックス",
+    "zh": "巨斧",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "グングニル",
+    "zh": "永恒之枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ケートス",
+    "zh": "刻托斯",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ゲンブ",
+    "zh": "玄武",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ゲームセンター",
+    "zh": "游戏厅",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "剧情场所名"
+  },
+  {
+    "ja": "コアスケルトン",
+    "zh": "核心骨架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "コアパーツ",
+    "zh": "核心零件",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "コアメモリ",
+    "zh": "核心内存",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "コマンダー・Ｉ",
+    "zh": "指挥官·Ｉ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "コマンドシールド",
+    "zh": "指挥盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "コマンドハンドガン",
+    "zh": "指挥官手枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "コントロールルーム",
+    "zh": "控制室",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "土星号控制室"
+  },
+  {
+    "ja": "ゴーストジャック",
+    "zh": "幽灵劫持",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "以黑色 LBX 为媒介的剧情技术"
+  },
+  {
+    "ja": "サイクロプス",
+    "zh": "独眼巨人",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "サイファー・エッジ",
+    "zh": "密码之刃",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "サドンデスX",
+    "zh": "骤死X",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "サヤ",
+    "zh": "沙耶",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "偶像艺名暂定。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "サラマンダー",
+    "zh": "火蜥蜴",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "サンダーアーム",
+    "zh": "雷电臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "サンダープロテクトⅣ",
+    "zh": "雷电防护Ⅳ",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "シズク",
+    "zh": "雫",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "沿用角色名牌。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "シブヤ武闘館",
+    "zh": "涩谷武斗馆",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "赛事场馆"
+  },
+  {
+    "ja": "シャイニングダガー",
+    "zh": "闪耀匕首",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "シャドールシファー",
+    "zh": "暗影路西法",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "シャンパオ",
+    "zh": "祥宝",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "中国地名"
+  },
+  {
+    "ja": "シュバリエシールド",
+    "zh": "骑士长盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ショウグン",
+    "zh": "将军",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ショックアーム",
+    "zh": "震击臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ショットガンSG5S",
+    "zh": "霰弹枪SG5S",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "シンジ",
+    "zh": "真司",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "沿用已校对名牌。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "シーカー",
+    "zh": "搜寻者",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "组织、旧总部和搜寻者面板"
+  },
+  {
+    "ja": "シーカーボード",
+    "zh": "搜寻者公告板",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "游戏内联络和委托界面"
+  },
+  {
+    "ja": "シーサーペント",
+    "zh": "海蛇",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ジェイソン・クロサワ",
+    "zh": "杰森·黑泽",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "片尾和对白"
+  },
+  {
+    "ja": "ジェシカ",
+    "zh": "杰西卡",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "角色称呼"
+  },
+  {
+    "ja": "ジェシカ・カイオス",
+    "zh": "杰西卡·凯奥斯",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "角色全名，独立称呼杰西卡"
+  },
+  {
+    "ja": "ジェネラル",
+    "zh": "将领",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジェネラルシールド",
+    "zh": "将军盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジオラマ",
+    "zh": "场景模型",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ジャイアントハンマー",
+    "zh": "巨人战锤",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジャッジ",
+    "zh": "裁判",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ジャッジソード",
+    "zh": "裁判剑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジャンヌF",
+    "zh": "贞德F",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ジュウベイ",
+    "zh": "十兵卫",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "学校支线暂定译名"
+  },
+  {
+    "ja": "ジョーカー",
+    "zh": "小丑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジョーカーX",
+    "zh": "小丑X",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ジョーカーズソウル",
+    "zh": "小丑之魂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジライヤ",
+    "zh": "自来也",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジ・エンプレス",
+    "zh": "女帝",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ジ・エンペラー",
+    "zh": "皇帝",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "スカルザー",
+    "zh": "斯卡尔泽",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スカーレットＲ",
+    "zh": "绯红Ｒ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "スクエアガード",
+    "zh": "方形护盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スザク",
+    "zh": "朱雀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スタングレネード",
+    "zh": "眩晕手雷",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スタンダードレギュレーション",
+    "zh": "标准规则",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スチールダガー",
+    "zh": "钢制匕首",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ステルスダガー",
+    "zh": "潜行匕首",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストライクシールド",
+    "zh": "强袭盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストライクライフル",
+    "zh": "强袭步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストライダーフレーム",
+    "zh": "疾行型框架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストラグルアーム",
+    "zh": "奋战臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストリートレギュレーション",
+    "zh": "街战",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ストームマシンガン",
+    "zh": "风暴机枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スナイプアーバレスト",
+    "zh": "狙击弩炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スナップリボルバー",
+    "zh": "速射左轮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スパイクランス",
+    "zh": "尖刺长枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スペリオルバズーカ",
+    "zh": "卓越火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "スレイブ・プレイヤー",
+    "zh": "受控玩家",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "受探测者控制而操纵 LBX 的玩家"
+  },
+  {
+    "ja": "スワン",
+    "zh": "天鹅",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ズール",
+    "zh": "祖尔",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "セイリュウ",
+    "zh": "青龙",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "セラフィックモード",
+    "zh": "炽天使模式",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "センシマン",
+    "zh": "战士侠",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "センチネルシールド",
+    "zh": "哨兵盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "セーブする",
+    "zh": "存档",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ゼネラル",
+    "zh": "通用规则",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ゼネラルレギュレーション",
+    "zh": "通用规则",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ゼノン",
+    "zh": "泽农",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ゼノンハルバード",
+    "zh": "泽农长戟",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ソニックアックス",
+    "zh": "音速战斧",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ソラ",
+    "zh": "空",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "名牌与对白。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "ソリッドシールド",
+    "zh": "坚固盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ソルジャー",
+    "zh": "士兵",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ソードサイクロン",
+    "zh": "剑刃旋风",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "タイタン",
+    "zh": "泰坦",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "タイディシールド",
+    "zh": "蒂迪盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "タイニーオービット",
+    "zh": "小轨道公司",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "已验收动画保留原写法，新增日文菜单用简中名"
+  },
+  {
+    "ja": "タカシ",
+    "zh": "隆",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "名牌和对白称呼。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "タワーシールド",
+    "zh": "塔盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ダウンロード",
+    "zh": "下载内容",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ダックシャトル",
+    "zh": "鸭子穿梭机",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "三组共识，W 载具名"
+  },
+  {
+    "ja": "ダフ屋の黄",
+    "zh": "黄牛老黄",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "祥宝倒票商，原文注音ふぁん"
+  },
+  {
+    "ja": "ダークパンドラ",
+    "zh": "暗黑潘多拉",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "チタニウムダガー",
+    "zh": "钛匕首",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "チューンナップポイント",
+    "zh": "调校点数",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "チョウヒ",
+    "zh": "张飞",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "ツバサ",
+    "zh": "翼",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "秋叶原支线人物暂定。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "ティターニア",
+    "zh": "蒂塔妮娅",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "テンションゲージ",
+    "zh": "斗志槽",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "战斗数值"
+  },
+  {
+    "ja": "テンペストアーム",
+    "zh": "风暴臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ディスティニーゲート",
+    "zh": "命运之门",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "防火墙"
+  },
+  {
+    "ja": "ディテクター",
+    "zh": "探测者",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "W 反派组织，项目暂定译名，避免与搜寻者混淆"
+  },
+  {
+    "ja": "デクー",
+    "zh": "迪库",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "デクーエース",
+    "zh": "王牌迪库",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "デスクローアーム",
+    "zh": "死爪臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "デスサイズハリケーン",
+    "zh": "死神飓风",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "デストロイライフル",
+    "zh": "毁灭步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "デス・スカッドX",
+    "zh": "死亡小队X",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "デュエルレイピア",
+    "zh": "决斗细剑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "データインストール",
+    "zh": "数据安装",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "トゥルーパー",
+    "zh": "突击兵",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "トゥループロテクター",
+    "zh": "真防护盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "トキオシア",
+    "zh": "托基西亚",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与托基西亚仓库统一"
+  },
+  {
+    "ja": "トキオシティ",
+    "zh": "托基奥市",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与托基西亚分开"
+  },
+  {
+    "ja": "トモキ",
+    "zh": "智树",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "名牌已校对，区别智也。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "トモヤ",
+    "zh": "智也",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "贫民窟人物。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "トリトーン",
+    "zh": "特里同",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "トロイ",
+    "zh": "特洛伊",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ドクター車両",
+    "zh": "检测车",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "线路检测列车"
+  },
+  {
+    "ja": "ドミニオンライフル",
+    "zh": "统御步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ドミネイター",
+    "zh": "统治者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ドラゴンインフェルノ",
+    "zh": "龙之炼狱",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ドラゴンタワー",
+    "zh": "龙塔",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "祥宝地标"
+  },
+  {
+    "ja": "ドラゴンネイル",
+    "zh": "龙爪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ナイトシールド",
+    "zh": "骑士盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ナイトフレーム",
+    "zh": "骑士型框架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ナイトメア",
+    "zh": "梦魇",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ナイトメアズソウル",
+    "zh": "梦魇之魂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ナイルブレード",
+    "zh": "尼罗河之刃",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ナズー",
+    "zh": "纳祖",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ナックル",
+    "zh": "拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ニクぬき",
+    "zh": "减重",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ニコイチ",
+    "zh": "二合一",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "配件合成系统，原文有（仮）时保留（暂名）"
+  },
+  {
+    "ja": "ネレイド",
+    "zh": "涅瑞伊得",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ノーブル・フレイヤ",
+    "zh": "尊贵芙蕾雅",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ハイパワーガトリング",
+    "zh": "强力加特林",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハイフレイムアーム",
+    "zh": "高热火焰臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハカイオー",
+    "zh": "破坏王",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハカイオー王牙",
+    "zh": "破坏王王牙",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "ハカイオー絶斗",
+    "zh": "破坏王绝斗",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "ハッカー軍団",
+    "zh": "黑客军团",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "秋叶原组织"
+  },
+  {
+    "ja": "ハンター",
+    "zh": "猎人",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハンターⅡ",
+    "zh": "猎人Ⅱ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ハンターライフル",
+    "zh": "猎人步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハンマー",
+    "zh": "重锤",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハーデス",
+    "zh": "哈迪斯",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハードバックラー",
+    "zh": "硬质圆盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ハードパルチザン",
+    "zh": "硬质长戟",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バスター",
+    "zh": "破坏者",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "バスターソード",
+    "zh": "破坏剑",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "バスターバズーカ",
+    "zh": "破坏火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バズーカ",
+    "zh": "火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バックラー",
+    "zh": "圆盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バトルアイテム",
+    "zh": "战斗道具",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バトルランス",
+    "zh": "战斗长枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バン",
+    "zh": "小班",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "称呼用小班，短名牌用班。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "バーサーカー",
+    "zh": "狂战士",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "バーニングバズーカ",
+    "zh": "燃烧火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バーンナックル",
+    "zh": "燃烧拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "バーンブレイズ",
+    "zh": "炽烈火焰",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パイルランス",
+    "zh": "打桩骑枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パスワード",
+    "zh": "密码",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パテもり",
+    "zh": "加厚",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パニッシュマシンガン",
+    "zh": "惩戒机枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パレードストリート",
+    "zh": "游行街道",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "地图和快递支线"
+  },
+  {
+    "ja": "パンツァーフレーム",
+    "zh": "装甲型框架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "パンツァーＦ",
+    "zh": "装甲型Ｆ",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "原文Ｆ是框架简称，保留原字宽"
+  },
+  {
+    "ja": "パンドラ",
+    "zh": "潘多拉",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "パーシヴァルF",
+    "zh": "珀西瓦尔F",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "パーフェクトZX3",
+    "zh": "完美ZX3",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヒロ",
+    "zh": "弘",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "仅指大空弘时，亲昵称呼可用小弘"
+  },
+  {
+    "ja": "ヒートブレイズ",
+    "zh": "热能烈焰",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヒーローソード",
+    "zh": "英雄剑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビクトリーエッジ",
+    "zh": "胜利之刃",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビビンバードX",
+    "zh": "比宾鸟X",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビビンバードガン",
+    "zh": "比宾鸟枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビビンブラスター",
+    "zh": "比宾爆破枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビャッコ",
+    "zh": "白虎",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビルニッジ天文台",
+    "zh": "比尔尼奇天文台",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "布林顿地区地标"
+  },
+  {
+    "ja": "ビームガーター",
+    "zh": "光束护盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビームパルサーガン",
+    "zh": "光束脉冲枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビームマシンガン",
+    "zh": "光束机枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ビームヴェクター",
+    "zh": "光束矢量枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ピノン",
+    "zh": "皮农",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "角色与通讯录。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "ファイアプロテクトⅡ",
+    "zh": "耐火防护Ⅱ",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ファイアースウィーツ",
+    "zh": "火焰甜心",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "与部队自称及装备说明统一"
+  },
+  {
+    "ja": "ファイタースピリット",
+    "zh": "斗士精神",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ファイナルステージ",
+    "zh": "最后一轮",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "阿尔忒弥斯决赛内的最后一轮"
+  },
+  {
+    "ja": "ファイナルブレイク",
+    "zh": "终极破击",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ファイヤーアーム",
+    "zh": "火焰臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ファラオブレード",
+    "zh": "法老之刃",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ファルコン",
+    "zh": "猎鹰",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "フェアリー",
+    "zh": "妖精",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "フェアリールージュ",
+    "zh": "绯红妖精",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "フェンリル",
+    "zh": "芬里尔",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "フライトデクー",
+    "zh": "飞行迪库",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "フライトデクーＡ",
+    "zh": "飞行迪库Ａ",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "フリントロックREV",
+    "zh": "燧发枪REV",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "フルメタルナックル",
+    "zh": "全金属拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "フルリペアキット",
+    "zh": "完全修理包",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "フレイヤ",
+    "zh": "芙蕾雅",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ブラックカイザー",
+    "zh": "黑凯撒",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ブラッティリボン",
+    "zh": "血色缎带",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ブラッディリボン",
+    "zh": "血色缎带",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "与原稿异形ブラッティリボン统一"
+  },
+  {
+    "ja": "ブリタニア時計台",
+    "zh": "布列塔尼亚钟楼",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "布林顿地标"
+  },
+  {
+    "ja": "ブリッツバズーカ",
+    "zh": "闪电火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブリントン",
+    "zh": "布林顿",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "英国城市"
+  },
+  {
+    "ja": "ブルド",
+    "zh": "斗牛犬",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブルドアックス",
+    "zh": "斗牛犬战斧",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブルーキャッツ",
+    "zh": "蓝猫",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "地点短名"
+  },
+  {
+    "ja": "ブルーリボン",
+    "zh": "蓝丝带",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブレイドランチャーＸ",
+    "zh": "刃发射器Ｘ",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブレイブナックル",
+    "zh": "勇者拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブレインジャック",
+    "zh": "脑控劫持",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "以 M 芯片为媒介的剧情技术"
+  },
+  {
+    "ja": "ブロウラーフレーム",
+    "zh": "格斗型框架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ブロードソード",
+    "zh": "阔剑",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "プラズマアーム",
+    "zh": "等离子臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "プリズムライフル",
+    "zh": "棱镜步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "プレイヤー名",
+    "zh": "玩家名",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "プロトゼノン",
+    "zh": "原型泽农",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヘッジホッグスパイク",
+    "zh": "刺猬尖刺",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヘッジホッグフレア",
+    "zh": "刺猬烈焰",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヘブンズ・アーサー",
+    "zh": "天界·亚瑟",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ベクター",
+    "zh": "矢量",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "ペルセウス",
+    "zh": "珀尔修斯",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "W 机体名，剧情与装备统一"
+  },
+  {
+    "ja": "ホエールキャノン",
+    "zh": "鲸鱼加农炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ホーネット",
+    "zh": "大黄蜂",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ホープ・エッジ",
+    "zh": "希望之刃",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ボルテックライフル",
+    "zh": "涡流步枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ポイントショップ",
+    "zh": "点数商店",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マイセット",
+    "zh": "个人配装",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マグナムキャノン",
+    "zh": "马格南炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マグナムブラスター",
+    "zh": "马格南爆破枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マコト",
+    "zh": "阿诚",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与爱美的支线对白。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "マシンランチャー",
+    "zh": "机动发射器",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マスカレードJ",
+    "zh": "假面J",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マスクド",
+    "zh": "蒙面",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "统一蒙面家族及各称号，保留原文拉丁字母"
+  },
+  {
+    "ja": "マスクドＪ",
+    "zh": "蒙面Ｊ",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マスターキング",
+    "zh": "大师之王",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マスターコマンド",
+    "zh": "大师指令",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マスターシールド",
+    "zh": "大师盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マッドドッグ",
+    "zh": "疯狗",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マッドネスアーム",
+    "zh": "狂暴臂",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "マッドロブスター",
+    "zh": "狂暴龙虾",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "マーズキャノン",
+    "zh": "火星加农炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ミコトノコダチ",
+    "zh": "命之小太刀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ミゼル",
+    "zh": "米泽尔",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "第十三章相关人名"
+  },
+  {
+    "ja": "ミソラ",
+    "zh": "美空",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "车站、学区及住宅区用名"
+  },
+  {
+    "ja": "ミソラタウン",
+    "zh": "美空镇",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "美空镇及车站简称"
+  },
+  {
+    "ja": "ミネルバ",
+    "zh": "密涅瓦",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "ミネルバ・デストロイ",
+    "zh": "密涅瓦·毁灭型",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ミョルニル",
+    "zh": "妙尔尼尔",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ミント",
+    "zh": "薄荷",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "偶像艺名。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "ムシャ",
+    "zh": "武者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ムラマサ",
+    "zh": "村正",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "メイジャーシールド",
+    "zh": "少校盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メガビームマシンガン",
+    "zh": "巨型光束机枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メガレーザーキャノン",
+    "zh": "巨型激光炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メタモ",
+    "zh": "梅塔莫",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メタモR",
+    "zh": "梅塔莫R",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "英文字宽随原文"
+  },
+  {
+    "ja": "メタルナックル",
+    "zh": "金属拳套",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メテオキャノン",
+    "zh": "流星炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メンテナンス",
+    "zh": "保养",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メンテナンスアイテム",
+    "zh": "保养道具",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "メンテナンスゲージ",
+    "zh": "保养槽",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "机体维护数值"
+  },
+  {
+    "ja": "ヤマト",
+    "zh": "大和",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "按人名使用。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "ユニオンソード",
+    "zh": "联合剑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ヨウキヒ",
+    "zh": "杨贵妃",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ライトスピア",
+    "zh": "光之长矛",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ライトバックラー",
+    "zh": "轻型圆盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ラウンドシールド",
+    "zh": "弧形盾",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ラズライトソード",
+    "zh": "天青石剑",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ラン",
+    "zh": "兰",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "仅指花咲兰时，装备用语与名称不做子串替换"
+  },
+  {
+    "ja": "ランキングバトル",
+    "zh": "排位赛",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ランチャー",
+    "zh": "发射器",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "リク",
+    "zh": "陆",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "模型店常客。只按完整名牌或实际指代匹配，不做子串替换。"
+  },
+  {
+    "ja": "リズー",
+    "zh": "里兹",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "リタリエイター",
+    "zh": "反击者",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "リュウビ",
+    "zh": "刘备",
+    "status": "locked_w",
+    "source": "terms/catalog_shared_names.json",
+    "usage": ""
+  },
+  {
+    "ja": "リュウビホウオウ",
+    "zh": "刘备凤凰",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "リュウビホウホウ",
+    "zh": "刘备凤凰",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ルシファー",
+    "zh": "路西法",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ルミナスエッジ",
+    "zh": "辉光刃",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レイプロテクトⅣ",
+    "zh": "光能防护Ⅳ",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レッドバズーカ",
+    "zh": "红色火箭筒",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レッドリボン",
+    "zh": "红丝带",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レベルあわせ",
+    "zh": "等级同步",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レーザーキャノン",
+    "zh": "激光炮",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レールガン",
+    "zh": "轨道枪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "レールガンM2",
+    "zh": "轨道炮M2",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ロケットフィスト",
+    "zh": "火箭拳",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ロビンH",
+    "zh": "罗宾H",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ワイルドフレーム",
+    "zh": "野性型框架",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ワータイガー",
+    "zh": "虎人",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ヴァンパンダ",
+    "zh": "吸血熊猫",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "三影ミカ",
+    "zh": "三影美香",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "角色名"
+  },
+  {
+    "ja": "古城 アスカ",
+    "zh": "古城明日香",
+    "status": "locked_w",
+    "source": "terms/story_locked_terms.json",
+    "usage": ""
+  },
+  {
+    "ja": "呉",
+    "zh": "吴",
+    "status": "reviewed",
+    "source": "W 原文及多个译稿交叉校对",
+    "usage": "排位赛角色，原文注音うー"
+  },
+  {
+    "ja": "大空 ヒロ",
+    "zh": "大空弘",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "角色名"
+  },
+  {
+    "ja": "宇宙英雄センシマン",
+    "zh": "宇宙英雄战士侠",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "特摄节目名，称呼沿用战士侠"
+  },
+  {
+    "ja": "宇崎 拓也",
+    "zh": "宇崎拓也",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "区别宇崎悠介"
+  },
+  {
+    "ja": "山野 バン",
+    "zh": "山野班",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与无空格原名统一"
+  },
+  {
+    "ja": "川村 アミ",
+    "zh": "川村亚美",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与无空格原名统一"
+  },
+  {
+    "ja": "店員",
+    "zh": "店员",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "斬虎刀",
+    "zh": "斩虎刀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "斬馬刀",
+    "zh": "斩马刀",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "新月光丸",
+    "zh": "新月光丸",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "暗黒騎士アキレス",
+    "zh": "暗黑骑士阿喀琉斯",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "格闘ゲーム",
+    "zh": "格斗游戏",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "海道 ジン",
+    "zh": "海道仁",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与无空格原名统一"
+  },
+  {
+    "ja": "灰原 ユウヤ",
+    "zh": "灰原裕也",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "采用中文角色名"
+  },
+  {
+    "ja": "真剣ジャスティス",
+    "zh": "真剑正义",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "矢沢リコ",
+    "zh": "矢泽理子",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "角色名"
+  },
+  {
+    "ja": "破壊王サウラス",
+    "zh": "破坏王萨乌拉斯",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "破壊王Ｇ-ＬＥＸ",
+    "zh": "破坏王Ｇ-ＬＥＸ",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "神刀ムラクモ",
+    "zh": "神刀丛云",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "神谷 コウスケ",
+    "zh": "神谷康介",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与已有康介统一"
+  },
+  {
+    "ja": "究極アキレスタンク",
+    "zh": "究极阿喀琉斯坦克",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "究極ブルド",
+    "zh": "究极斗牛犬",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "竜帝ルシファー",
+    "zh": "龙帝路西法",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "竜火棍",
+    "zh": "龙火棍",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "竜炎棍",
+    "zh": "龙炎棍",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "聖騎士エンペラー",
+    "zh": "圣骑士皇帝",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "花咲 ラン",
+    "zh": "花咲兰",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "角色全名，独立称呼兰"
+  },
+  {
+    "ja": "超プラズマバースト",
+    "zh": "超等离子爆发",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "超銀河ブレード",
+    "zh": "超银河之刃",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "辻斬り",
+    "zh": "街头袭击",
+    "status": "reviewed",
+    "source": "W 原文与译稿对校",
+    "usage": "同名支线"
+  },
+  {
+    "ja": "通信バトル",
+    "zh": "联机对战",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "赛事菜单"
+  },
+  {
+    "ja": "通信対戦",
+    "zh": "联机对战",
+    "status": "locked_w",
+    "source": "本轮系统、剧情及装备稿对校",
+    "usage": "赛事菜单"
+  },
+  {
+    "ja": "郷田 ハンゾウ",
+    "zh": "乡田半藏",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "简体姓名"
+  },
+  {
+    "ja": "銃士パーシヴァル",
+    "zh": "枪士珀西瓦尔",
+    "status": "series_reference",
+    "source": "terms/system_series_additions.json",
+    "usage": ""
+  },
+  {
+    "ja": "雷皇ブリッツバグナウ",
+    "zh": "雷皇闪电爪",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "霊刀クサナギ",
+    "zh": "灵刀草薙",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "霊剣アロンダイト",
+    "zh": "灵剑阿隆戴特",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "青島 カズヤ",
+    "zh": "青岛和也",
+    "status": "reviewed",
+    "source": "terms/story_seed.json",
+    "usage": "与无空格原名统一"
+  },
+  {
+    "ja": "風摩 キリト",
+    "zh": "风摩桐人",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "局部字形 G83 为摩，非原种子中的笠"
+  },
+  {
+    "ja": "黒刀アメノハバキリ",
+    "zh": "黑刀天羽羽斩",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "黒鉄棍",
+    "zh": "黑铁棍",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "Ｋ・アーサー",
+    "zh": "Ｋ·亚瑟",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  },
+  {
+    "ja": "ＬＢＸカード",
+    "zh": "ＬＢＸ卡",
+    "status": "boost_reference",
+    "source": "BOOST glossary.tsv"
+  },
+  {
+    "ja": "ＬＢＸバトル",
+    "zh": "ＬＢＸ对战",
+    "status": "locked_w",
+    "source": "W v001/v002 term records"
+  },
+  {
+    "ja": "ＮＩＣＳ",
+    "zh": "ＮＩＣＳ",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "保留英文及原有宽度"
+  },
+  {
+    "ja": "ＮＩＣＳオペレーター",
+    "zh": "ＮＩＣＳ通讯员",
+    "status": "proposed_w",
+    "source": "terms/story_seed.json",
+    "usage": "保留全角 ＮＩＣＳ"
+  },
+  {
+    "ja": "ＴＯアキレス",
+    "zh": "ＴＯ阿喀琉斯",
+    "status": "series_reference",
+    "source": "terms/system_series_candidates.json",
+    "usage": ""
+  }
+]

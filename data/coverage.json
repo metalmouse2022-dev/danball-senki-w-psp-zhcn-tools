@@ -1,0 +1,117 @@
+{
+  "source": "3078.iso",
+  "source_bytes": 1750728704,
+  "counts": {
+    "overlay": 8,
+    "mron": 22634,
+    "tag_OVLY": 8,
+    "tag_SEEK": 8740,
+    "nested_entries": 8968,
+    "cpk_members": 9180,
+    "other_cpk_AFS2": 67,
+    "tag_ACF-": 1,
+    "tag_ACB-": 1017,
+    "tag_MESH": 6225,
+    "tag_SCE-": 3118,
+    "tag_ATD-": 63,
+    "tag_RMDT": 2015,
+    "tag_RMD-": 4251,
+    "tag_AATD": 3,
+    "tag_IMAG": 4284,
+    "tag_IMGR": 73,
+    "tag_COLL": 371,
+    "sce_parsed": 3118,
+    "rmd": 4251,
+    "rmd_font_only": 1852,
+    "cell_14": 1516,
+    "rmd_paired": 1951,
+    "messages": 53325,
+    "cell_10": 855,
+    "tag_PRM-": 493,
+    "other_cpk_PSMF": 57,
+    "tag_ANIM": 9857,
+    "tag_DIV-": 2742,
+    "tag_CLP-": 68,
+    "tag_RIF-": 5156,
+    "seek_files": 324,
+    "seek_children": 5154,
+    "tag_FPD-": 337,
+    "cell_16": 6,
+    "cell_12": 22,
+    "tag_BIND": 3311,
+    "tag_TRJ-": 75,
+    "seek_non_mron": 228,
+    "empty_seek_files": 83,
+    "tag_CV--": 444,
+    "tag_LSD-": 444
+  },
+  "unique_bitmaps": 6533,
+  "global_glyph_ids_used": 278,
+  "errors": [],
+  "script_japanese_constants": 0,
+  "program_string_candidates": 0,
+  "overlay_payloads": [
+    {
+      "source": "rif/BattleOverlay.rif/0",
+      "bytes": 1278620,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/FieldCommonOverlay.rif/0",
+      "bytes": 731964,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/FieldMenuCustomizeOverlay.rif/0",
+      "bytes": 546132,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/FieldMenuOverlay.rif/0",
+      "bytes": 260524,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/FieldOverlay.rif/0",
+      "bytes": 231752,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/GashaponOverlay.rif/0",
+      "bytes": 34644,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/ShopOverlay.rif/0",
+      "bytes": 508400,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    },
+    {
+      "source": "rif/TitleOverlay.rif/0",
+      "bytes": 81224,
+      "embedded_mron_markers": 0,
+      "raw_rmd_magic": 0,
+      "jp_string_candidates": 0
+    }
+  ],
+  "other_layers": {
+    "EBOOT/OVLY": "heuristic CP932 candidates, runtime consumer review pending",
+    "SCE": "Lua constants decoded and Japanese candidates listed",
+    "IMAG/IMGR/PSMF/ACB": "graphics, movies and sound outside text translation pass",
+    "INSDATA.DNS": "install cache, not authoritative disc text source"
+  }
+}

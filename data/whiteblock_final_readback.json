@@ -1,0 +1,170 @@
+{
+  "sampled_fonts": 16,
+  "samples": [
+    {
+      "source": "ins/6580/5",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/6580/6",
+      "cell": 14,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1107/s108/1",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": false,
+      "passed": true
+    },
+    {
+      "source": "ins/1107/s96/1",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": false,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s1/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s99/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1002/7",
+      "cell": 14,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/12480/1",
+      "cell": 14,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/49143/7",
+      "cell": 14,
+      "atlas": [
+        128,
+        16
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/53395/1",
+      "cell": 14,
+      "atlas": [
+        64,
+        64
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/6815/5",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1107/s82/1",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": false,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s142/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s187/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s290/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    },
+    {
+      "source": "ins/1109/s344/0",
+      "cell": 10,
+      "atlas": [
+        64,
+        32
+      ],
+      "added_texture": true,
+      "passed": true
+    }
+  ],
+  "seek_lengths_checked": 483,
+  "accepted_scene_identical": true,
+  "independent_slz_readback": true,
+  "offline_passed": true,
+  "runtime_verified": false
+}

@@ -1,0 +1,20 @@
+{
+  "occurrences": {
+    "ready": 50223,
+    "dummy": 1954,
+    "preserve": 1148
+  },
+  "readable_unique": 19295,
+  "exact_duplicate_occurrences": 30928,
+  "reuse": {
+    "reuse_candidate": 1591,
+    "locked_w": 20
+  },
+  "queue_counts": {
+    "catalog": 2921,
+    "system": 475,
+    "story": 14288
+  },
+  "mapped_bitmap_keys": 6533,
+  "unresolved_glyph_keys": 0
+}

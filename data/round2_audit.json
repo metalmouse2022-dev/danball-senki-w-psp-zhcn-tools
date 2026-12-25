@@ -1,0 +1,79 @@
+{
+  "source": "3078.iso",
+  "scope": "PSP RMD text plus program/Lua string scan",
+  "extracted_records": 53325,
+  "rmd_resources": 4251,
+  "extraction_errors": 0,
+  "unread_occurrences": 0,
+  "occurrence_states": {
+    "ready": 50223,
+    "dummy": 1954,
+    "preserve": 1148
+  },
+  "occurrences_per_font_cell": {
+    "14": 42973,
+    "10": 8298,
+    "16": 57,
+    "12": 1997
+  },
+  "translated_unique": 19295,
+  "translated_occurrences": 50223,
+  "exact_duplicate_occurrences": 30928,
+  "pending_unique": 0,
+  "groups_by_category": {
+    "catalog": 4179,
+    "story": 14485,
+    "system": 631
+  },
+  "translation_sources": {
+    "agent_draft": 13846,
+    "api_draft": 3212,
+    "reuse_candidate": 1512,
+    "locked_w": 20,
+    "reviewed": 426,
+    "runtime_composition": 18,
+    "glossary_reuse": 105,
+    "agent_source_review": 80,
+    "model_suffix_reuse": 76
+  },
+  "glossary_entries": 469,
+  "runtime_compositions": 8,
+  "runtime_parts": 18,
+  "slot_estimate_exceeded": [
+    {
+      "id": "f3b14369e5f55c349d27",
+      "message": "が",
+      "zh": "学会",
+      "original_bytes": 3,
+      "estimated_bytes": 5
+    }
+  ],
+  "source_exceptions": [
+    {
+      "id": "376371187aa828246f48",
+      "zh": "怎么f…￥s？",
+      "note": "原盘 12px 消息混有 f、￥、s，核实原字码及点阵。仅译可辨的问句片段并保留异常符号。",
+      "source_exception": "ambiguous_original_mixed_text",
+      "occurrence": "ins/59004/s118/1:22383:83"
+    }
+  ],
+  "offline_validation": [
+    "source bytes",
+    "unique IDs",
+    "occurrence references",
+    "controls",
+    "original English and numbers",
+    "display symbols",
+    "slot estimate"
+  ],
+  "game_runtime": "pending repack and user-approved runtime verification",
+  "sha256": {
+    "coverage.json": "df64fd730c2c62d289c6d349242cb0ee885081f17fcba85506f244df1ec45063",
+    "occurrences.jsonl": "2bd0d6f075aeeaae8977682da62b650e8f3b3879aa5d4225702f57f62a93c835",
+    "unique.jsonl": "b9d1e96d9a9d78aa3073212e9eb1ec6cb0546071b4a005f5127037292a9bd04d",
+    "translation_memory.jsonl": "d87bc124a02e592dd27f798f88fbc517e7fe5f23572e43ea0ca6119794537e1e",
+    "translation_pending.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime_compositions.json": "7dea9fe231406142f1d19e0a4c4ef0ffbdfcf435b8b9231fe6333cf0d79ca84c",
+    "glossary.json": "f8f44ef99a2792ed320f58e2ea64a884b394acc2d611017efdec8ac1700069df"
+  }
+}

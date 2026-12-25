@@ -1,0 +1,18 @@
+{
+  "positions": {
+    "reused": 46177,
+    "literal": 3611,
+    "translate": 2951,
+    "source_review": 115
+  },
+  "unique": {
+    "reused": 13743,
+    "translate": 2307,
+    "source_review": 103
+  },
+  "image_positions": 1318,
+  "unique_images": 1291,
+  "not_found_by_exact_image_hash_in_base": 91,
+  "inferred_glyphs": 793,
+  "matched_glyph_silhouettes": 94
+}

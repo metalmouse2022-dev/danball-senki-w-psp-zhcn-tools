@@ -1,0 +1,12 @@
+# 核心资源解析、字库与 ISO/CPK 构建依赖
+numpy
+Pillow
+numba
+pycdlib
+
+# 可选依赖（仅局部 OCR、反汇编或在线探针脚本需要）
+# capstone        # live_whiteblock_probe.py / 离线 MIPS 反汇编
+# opencv-python   # 图片辅助处理
+# fontTools       # 字体检查与矢量子集
+# onnxruntime     # probe_w_glyph_ocr.py 本地 OCR 推理
+# websockets      # live_whiteblock_probe.py 连接 PPSSPP WebSocket 调试器

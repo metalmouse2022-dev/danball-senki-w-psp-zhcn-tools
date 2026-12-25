@@ -1,0 +1,232 @@
+{
+  "zip_sha256": "d3def4b3df6069ad1c08378350c607c6c49555f758019db85bba942d1fd9a1d7",
+  "source_sha256": "7025a4e889302b1e426b4deaa29dacc8b08607a96c4bdbe15ea6c5b06eb5d93b",
+  "iso_sha256": "10de76786ea8ad7051fb1c7e1fb8fb2530390439bed418ed240b33d1e314e39e",
+  "packages": {
+    "DA2File_psp_ex01.EDAT": {
+      "examined": 1379,
+      "images": [
+        {
+          "source": "1000/86",
+          "donor": "main/1000/86",
+          "uid": 2,
+          "before_sha256": "a9955a6330d78e20c649a14d917360df3206da7b02ebdd0e8cdb6818527749ad",
+          "after_sha256": "faf99c76b87c508673015bc648072aa182c222fe8fc938a32c9b08cfc20106a0",
+          "offset": 1697280,
+          "before_packed": 20680,
+          "after_packed": 13461,
+          "raw_size": 67120
+        },
+        {
+          "source": "1049/0",
+          "donor": "ins/1049/0",
+          "uid": 28,
+          "before_sha256": "83ac04268aad9c70074b628c11726ec4743c08b583745ade8fab608f2f4c6c8d",
+          "after_sha256": "e49faff540260e7fc2ab92451a65cfcc54a02b75961ccdb219fb614b4d428f4b",
+          "offset": 2697536,
+          "before_packed": 20754,
+          "after_packed": 14372,
+          "raw_size": 67120
+        },
+        {
+          "source": "1100/4",
+          "donor": "main/1100/4",
+          "uid": 5,
+          "before_sha256": "e100965edb357ff6afe4fb4c62cee09c3d7f0baf481f643ae3bb653e71ee2abe",
+          "after_sha256": "39a3645b60674acb43e3230c458ae182120702bdb99254644b4f8fcaf8a49309",
+          "offset": 3264880,
+          "before_packed": 13040,
+          "after_packed": 3833,
+          "raw_size": 132640
+        },
+        {
+          "source": "1100/5",
+          "donor": "main/1100/5",
+          "uid": 6,
+          "before_sha256": "55f3b1f410115f00079e37fe587ca707f6e72cdcb778845184be5292dc66da33",
+          "after_sha256": "8bd947ed715d8418e83055629a5773ca5ff1f746cad9d8427796639cd42a429c",
+          "offset": 3277920,
+          "before_packed": 14906,
+          "after_packed": 5677,
+          "raw_size": 132640
+        },
+        {
+          "source": "1100/15",
+          "donor": "main/1100/15",
+          "uid": 10,
+          "before_sha256": "948e78b2343f5c1b9222132d86927f293008b286b322c091c8ce2a7ac826d730",
+          "after_sha256": "c5c52dcd26763a8f87767524b8e2ff12005c67666aadb609457c5ad8471d5330",
+          "offset": 3331072,
+          "before_packed": 2462,
+          "after_packed": 1257,
+          "raw_size": 8784
+        },
+        {
+          "source": "1100/16",
+          "donor": "main/1100/16",
+          "uid": 11,
+          "before_sha256": "1a3d6a93ca94dd03028cc30bda1678f60ecb56a3b80ed1eb504071ca36d1e454",
+          "after_sha256": "a2467843a9de32e96d1f2690bd960c849750dcd593aaaf9d5bb37362c1a484da",
+          "offset": 3333536,
+          "before_packed": 2282,
+          "after_packed": 1581,
+          "raw_size": 8784
+        },
+        {
+          "source": "13010/0",
+          "donor": "ins/13010/0",
+          "uid": 2049,
+          "before_sha256": "cb418a701e7a0311ade2155d48caf2263ed4b3efe36e15157c577389147d8ee2",
+          "after_sha256": "f68181e16d71c8eb32920f7d406a1aadb5d3ac5073041f681bb3e3c14919824a",
+          "offset": 230408640,
+          "before_packed": 9838,
+          "after_packed": 9587,
+          "raw_size": 67120
+        },
+        {
+          "source": "13014/3",
+          "donor": "ins/13014/3",
+          "uid": 2060,
+          "before_sha256": "319b6ab2d63ef35639b3b8d5b68910171578b43175b0d2563a70daf9117600f1",
+          "after_sha256": "ef670a2ba269c21d464481c79bfb42cda61a1eb7c9749bf52d7e1c9fe5397d1d",
+          "offset": 230629072,
+          "before_packed": 10002,
+          "after_packed": 7940,
+          "raw_size": 67120
+        },
+        {
+          "source": "47009/4",
+          "donor": "ins/47009/4",
+          "uid": 2070,
+          "before_sha256": "b14f907e9cb028c13c7d158c1a788e6c842cd94d50520af11723e1edff4b3865",
+          "after_sha256": "af0ad525d8cd1390cc9615d7884375e9b92ef06190fc516b923cf9c9c7c5cf8d",
+          "offset": 231256448,
+          "before_packed": 3134,
+          "after_packed": 1625,
+          "raw_size": 16976
+        },
+        {
+          "source": "47360/3",
+          "donor": "ins/47360/3",
+          "uid": 2110,
+          "before_sha256": "7693848650450b5592a2686ab9e82e7293f973dffcc0a4cc652da728748bcaf0",
+          "after_sha256": "17afeadee5029f6ee9f1defc5b4850a33c7c543fa7b99c7a9f48fee9d3b2ad69",
+          "offset": 231393792,
+          "before_packed": 2118,
+          "after_packed": 1067,
+          "raw_size": 8784
+        },
+        {
+          "source": "48123/21",
+          "donor": "ins/48123/21",
+          "uid": 2180,
+          "before_sha256": "cc252d6d796150326096febb25168bd023627c0971f5f49b2918da6acba52e45",
+          "after_sha256": "4a266c5f6b2042dcea9cd12fd02400106158a67830042e16f2bde7761ebb0526",
+          "offset": 231866080,
+          "before_packed": 1768,
+          "after_packed": 1142,
+          "raw_size": 8784
+        },
+        {
+          "source": "48178/14",
+          "donor": "ins/48178/14",
+          "uid": 2199,
+          "before_sha256": "4cac73c1b699e356538c91ca33a28341cb2bada1ad32cb99ec48c57b878207b5",
+          "after_sha256": "f6db25b42d0b1bbce24505f007b1acc679eb3bf02abc25d34fd5cb6ae83dceb4",
+          "offset": 231957856,
+          "before_packed": 1980,
+          "after_packed": 1195,
+          "raw_size": 8784
+        },
+        {
+          "source": "48208/14",
+          "donor": "ins/48208/14",
+          "uid": 2202,
+          "before_sha256": "7f1101c0eb029fe5f709b71064674f3bf99104cbf6cd515fce0d26d5596ef4bc",
+          "after_sha256": "ce32dc09aeec2e803d0a871b6130227d369c00d5ff99cca0d936dcb5ea53fb95",
+          "offset": 232037248,
+          "before_packed": 2362,
+          "after_packed": 1380,
+          "raw_size": 16976
+        },
+        {
+          "source": "48408/11",
+          "donor": "ins/48408/11",
+          "uid": 2220,
+          "before_sha256": "3a8e861e63c568d266dc6674f10aa4a3d42373651d22aae46108688c829ff22c",
+          "after_sha256": "788854b3dad9913d492ac531beeeee952e2a19e3ee9c114c1bbbda87806102d3",
+          "offset": 232148208,
+          "before_packed": 2202,
+          "after_packed": 1164,
+          "raw_size": 8784
+        }
+      ]
+    },
+    "DA2File_psp_ex02.EDAT": {
+      "examined": 85,
+      "images": [
+        {
+          "source": "1000/86",
+          "donor": "main/1000/86",
+          "uid": 2,
+          "before_sha256": "a9955a6330d78e20c649a14d917360df3206da7b02ebdd0e8cdb6818527749ad",
+          "after_sha256": "faf99c76b87c508673015bc648072aa182c222fe8fc938a32c9b08cfc20106a0",
+          "offset": 331264,
+          "before_packed": 20680,
+          "after_packed": 13461,
+          "raw_size": 67120
+        },
+        {
+          "source": "1100/4",
+          "donor": "main/1100/4",
+          "uid": 5,
+          "before_sha256": "e100965edb357ff6afe4fb4c62cee09c3d7f0baf481f643ae3bb653e71ee2abe",
+          "after_sha256": "39a3645b60674acb43e3230c458ae182120702bdb99254644b4f8fcaf8a49309",
+          "offset": 1288560,
+          "before_packed": 13040,
+          "after_packed": 3833,
+          "raw_size": 132640
+        },
+        {
+          "source": "1100/5",
+          "donor": "main/1100/5",
+          "uid": 6,
+          "before_sha256": "55f3b1f410115f00079e37fe587ca707f6e72cdcb778845184be5292dc66da33",
+          "after_sha256": "8bd947ed715d8418e83055629a5773ca5ff1f746cad9d8427796639cd42a429c",
+          "offset": 1301600,
+          "before_packed": 14906,
+          "after_packed": 5677,
+          "raw_size": 132640
+        },
+        {
+          "source": "1100/15",
+          "donor": "main/1100/15",
+          "uid": 10,
+          "before_sha256": "948e78b2343f5c1b9222132d86927f293008b286b322c091c8ce2a7ac826d730",
+          "after_sha256": "c5c52dcd26763a8f87767524b8e2ff12005c67666aadb609457c5ad8471d5330",
+          "offset": 1354784,
+          "before_packed": 2462,
+          "after_packed": 1257,
+          "raw_size": 8784
+        },
+        {
+          "source": "1100/16",
+          "donor": "main/1100/16",
+          "uid": 11,
+          "before_sha256": "1a3d6a93ca94dd03028cc30bda1678f60ecb56a3b80ed1eb504071ca36d1e454",
+          "after_sha256": "a2467843a9de32e96d1f2690bd960c849750dcd593aaaf9d5bb37362c1a484da",
+          "offset": 1357248,
+          "before_packed": 2282,
+          "after_packed": 1581,
+          "raw_size": 8784
+        }
+      ]
+    },
+    "DA2FILE_PSP_OVL.DNS": {
+      "examined": 0,
+      "images": []
+    }
+  },
+  "offline_verified": true,
+  "runtime_verified": false
+}

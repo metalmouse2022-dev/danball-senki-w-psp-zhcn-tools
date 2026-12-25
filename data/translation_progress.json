@@ -1,0 +1,20 @@
+{
+  "translated_unique": 19295,
+  "readable_unique": 19295,
+  "glossary_entries": 469,
+  "pending_unique": 0,
+  "rejected_candidates": 5,
+  "stale_drafts": 114,
+  "source_agent_draft": 13846,
+  "occurrences_with_translation": 50223,
+  "slot_estimate_exceeded": 1,
+  "literal_width_restored": 413,
+  "source_api_draft": 3212,
+  "source_reuse_candidate": 1512,
+  "source_locked_w": 20,
+  "source_reviewed": 426,
+  "source_runtime_composition": 18,
+  "source_glossary_reuse": 105,
+  "source_agent_source_review": 80,
+  "source_model_suffix_reuse": 76
+}
